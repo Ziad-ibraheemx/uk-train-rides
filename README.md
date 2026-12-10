@@ -449,11 +449,12 @@ and supported the learning process.
 
 ------------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}UK Train Rides -- From Raw Data to Business
-Insights`</strong>`{=html}
-```{=html}
-</p>
-```
+
+---
+
+<div align="center">
+
+**UK Train Rides — From Raw Data to Business Insights**
+
+</div>
+
