@@ -444,7 +444,7 @@ This project was developed collaboratively by a six-member team, with responsibi
 | **Safa Nasser** | **SQL Analyst** – Responsible for the SQL phase, including data preparation and SQL-based analysis. |
 | **Eman Abdullah** | **SQL Analyst** – Responsible for the SQL phase, including data preparation and SQL-based analysis. |
 | **Rehab Maher** | **Power BI Developer** – Responsible for the Power BI dashboard and reporting. |
-| **Jana Ahmed** | **Power BI Developer** – Responsible for the Power BI dashboard and reporting. |
+| **gana Ahmed** | **Power BI Developer** – Responsible for the Power BI dashboard and reporting. |
 
 ## Acknowledgements
 
