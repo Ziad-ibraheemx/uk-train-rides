@@ -1,23 +1,19 @@
 # UK Train Rides \| End-to-End Data Analytics Project
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Turning UK railway ticket data into operational,
-commercial, and forecasting insights`</strong>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/SQL-MySQL%208.0-blue?logo=mysql" alt="MySQL">`{=html}
-`<img src="https://img.shields.io/badge/Python-EDA%20%26%20Forecasting-yellow?logo=python" alt="Python">`{=html}
-`<img src="https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-yellow?logo=powerbi" alt="Power BI">`{=html}
-`<img src="https://img.shields.io/badge/Project-End--to--End-success" alt="End-to-End Project">`{=html}
-```{=html}
-</p>
-```
+
+<div align="center">
+
+# UK Train Rides
+
+**Turning UK railway ticket data into operational, commercial, and forecasting insights**
+
+<img src="https://img.shields.io/badge/SQL-MySQL%208.0-blue?logo=mysql" alt="MySQL">
+<img src="https://img.shields.io/badge/Python-EDA%20%26%20Forecasting-yellow?logo=python" alt="Python">
+<img src="https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-yellow?logo=powerbi" alt="Power BI">
+<img src="https://img.shields.io/badge/Project-End--to--End-success" alt="End-to-End Project">
+
+</div>
+
 ## Project Overview
 
 **UK Train Rides** is an end-to-end data analytics project focused on
