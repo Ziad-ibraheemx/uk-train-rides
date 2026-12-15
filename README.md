@@ -36,6 +36,20 @@ The overall goal is to transform raw transactional data into reliable
 insights that can support operational planning and better business
 decisions.
 
+---
+
+## 🗺️ Project Roadmap
+
+<p align="center">
+  <img
+    src="UK Train Rides Analytics Infographic (1).png"
+    alt="UK Train Rides - Project Roadmap"
+    width="100%"
+  />
+</p>
+
+---
+
 ## Business Problem
 
 Railway operators need to understand both the commercial and operational
