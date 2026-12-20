@@ -377,49 +377,6 @@ The project distinguishes between **source-data preservation** and
 in prepared tables or analysis copies; the original raw records are
 retained as a reference.
 
-## Repository Structure
-
-A suggested GitHub repository structure is:
-
-``` text
-UK-Train-Rides/
-│
-├── README.md
-│
-├── data/
-│   ├── raw/
-│   │   └── UK Train Rides new.csv
-│   └── processed/
-│       ├── daily_historical_metrics.csv
-│       ├── monthly_historical_metrics.csv
-│       ├── route_performance.csv
-│       └── ...
-│
-├── SQL/
-│   ├── 01_create_database.sql
-│   ├── 02_import_dataset.sql
-│   ├── 03_data_exploration.sql
-│   ├── 04_data_cleaning.sql
-│   ├── 05_data_modeling.sql
-│   ├── 06_sql_analysis.sql
-│   ├── 07_kpis.sql
-│   ├── 08_create_views.sql
-│   ├── 09_data_validation.sql
-│   └── full_script_all_steps.sql
-│
-├── Python/
-│   └── UK_Train_Rides_Python_Analysis_Forecasting.ipynb
-│
-├── PowerBI/
-│   └── UK_Train_Rides_Dashboard.pbix
-│
-└── docs/
-    └── project-documentation.pdf
-```
-
-> This is a recommended structure. Keep only folders and filenames that
-> actually exist in your repository, and update the names above to match
-> your final files.
 
 ## How to Run the Project
 
