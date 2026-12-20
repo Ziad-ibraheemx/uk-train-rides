@@ -49,6 +49,42 @@ decisions.
 </p>
 
 ---
+## 📊 Interactive Power BI Dashboard Showcase
+
+* 🎬 **Project Teaser Video:** [Watch the quick teaser on YouTube](https://youtu.be/7jbnNEA0Km4)
+* 🎥 **Full Walkthrough Video:** [Watch the full dashboard demo on YouTube](https://youtu.be/sCJZrzr3Xq4)
+
+---
+
+### 1. Executive Overview
+High-level KPIs covering total revenue (£742K), total journeys (32K), average ticket price (£23.44), cancellation rate (5.94%), monthly trends, and ticket class breakdown.
+
+![Executive Overview](images/executive-overview.png)
+
+### 2. Station, Journey & Revenue Analysis
+Breakdown of top departure stations by revenue, journey status distribution (on-time, delayed, cancelled), and arrivals vs. departures across top stations.
+
+![Station, Journey & Revenue Analysis](images/station-journey-revenue.png)
+
+### 3. Station Details (Drill-Through)
+Detailed station-level view showcasing monthly departures vs. arrivals, ticket class distribution, journey status, and monthly departure revenue.
+
+![Station Details](images/station-details.png)
+
+### 4. Service Reliability & Delay Analysis
+Operational reliability metrics including on-time performance (86.8%), delayed journeys (7.2%), average delay time (42.2 min), and monthly/weekly delay trends.
+
+![Service Reliability & Delay Analysis](images/service-reliability-delay.png)
+
+### 5. Tickets & Purchase Insights
+Analysis of booking behavior, online purchase share (58.51%), ticket types, payment methods, and revenue distribution across price bins.
+
+![Ticket & Purchase Insights](images/ticket-purchase-insights.png)
+
+### 6. What-If Analysis
+Interactive scenario modeling allowing stakeholders to adjust price changes and elasticity across ticket types to simulate projected journeys and revenue.
+
+![What if Analysis](images/what-if-analysis.png)
 
 ## Business Problem
 
